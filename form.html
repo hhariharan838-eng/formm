@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <style>
+        body{
+            padding: 0;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }  
+        .login-container{
+            background-color: aliceblue;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+            width: 360px;
+        }
+        .login-container h1{
+            margin-bottom: 20px;
+            color: #333;
+            text-align: center;
+        }
+        .login-container label{
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #444;
+        }
+        .login-container button{
+            width: 100%;
+            padding: 5px;
+            background-color: bisque;
+            color: black;
+            border: none;
+            border-radius: 10px;
+            margin-top: 5px;
+            cursor: pointer;
+        }
+        .login-container input[type="text"],
+        .login-container input[type="number"],
+        .login-container input[type="email"]{
+            width: 210px;
+            padding: 10px;
+            margin-top: 3px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+            transition: 0.3s;
+        }
+        .login-container button:hover{
+            background: #0056b3;
+        }
+        .login-container button:hover {
+            transform: scale(1.04);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+    <h1>Anime Survey List</h1>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+            <br>
+            <label for="number">Phone Number:</label>
+            <input type="number" name="number" placeholder="Enter your Number" pattern="^d/[0-9]" maxlength="10" required>
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" name="email" placeholder="Enter your Email" required>
+            <br>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="female">Female
+            <br>
+            <label for="hobby">Fav anime:</label>
+            <input type="checkbox" name="hobby" value="one">One Piece
+            <input type="checkbox" name="hobby" value="two">Attack on Titan
+            <input type="checkbox" name="hobby" value="three">Bleach
+            <input type="checkbox" name="hobby" value="others">Others
+            <br>
+            <label for="feedback">Your Thoughts:</label>
+            <input type="text" id="feedback" placeholder="Write something about anime...">
+            <br>
+            <br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>     
+        </form>
+    </div>
+
+</body>
+</html>
